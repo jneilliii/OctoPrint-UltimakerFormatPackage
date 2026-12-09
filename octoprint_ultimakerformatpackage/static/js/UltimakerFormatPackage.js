@@ -176,7 +176,7 @@ $(function() {
 
 			$("#files_template_machinecode").text(function () {
 				var return_value = inline_thumbnail_template + $(this).text();
-				return_value = return_value.replace(regex, '<div class="btn-group action-buttons">$1	' + template + '></div>');
+				return_value = return_value.replace(regex, '<div class="btn-group action-buttons">$1	' + template + '</div>');
 				return return_value;
 			});
 		});

@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "OctoPrint-UltimakerFormatPackage"
-version = "1.2.0"
+version = "1.2.1"
 description = "Plugin that allows the upload of Cura exported ufp file format."
 authors = [
     { name = "jneilliii", email = "jneilliii+github@gmail.com" },

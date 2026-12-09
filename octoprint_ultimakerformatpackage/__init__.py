@@ -28,7 +28,7 @@ class UltimakerFormatPackagePlugin(octoprint.plugin.SettingsPlugin,
 		self._folderRemovalLastAdded = {}
 		self._waitForAnalysis = False
 		self._analysis_active = False
-		self.regex_extension = re.compile("\.(?:gco(?:de)?(?:\.ufp)?)$")
+		self.regex_extension = re.compile(r"\.(?:gco(?:de)?(?:\.ufp)?)$")
 
 	##~~ SettingsPlugin mixin
 
